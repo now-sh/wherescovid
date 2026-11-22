@@ -50,8 +50,8 @@
   
   /* Borders and Shadows */
   --border-color: var(--dracula-current);
-  --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-  --box-shadow-hover: 0 8px 25px rgba(189, 147, 249, 0.2);
+  --box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.3);
+  --box-shadow-hover: 0 0.5rem 1.5625rem rgba(189, 147, 249, 0.2);
 }
 
 /* Global Styles */
@@ -61,7 +61,7 @@
 
 html {
   scroll-behavior: smooth;
-  font-size: 16px; /* Base font size for rem calculations */
+  font-size: 1rem; /* Base font size for rem calculations */
 }
 
 body {
@@ -114,7 +114,7 @@ a:hover {
 /* Cards */
 .card {
   background-color: var(--card-bg) !important;
-  border: 1px solid var(--card-border) !important;
+  border: 0.0625rem solid var(--card-border) !important;
   border-radius: 0.5rem;
   box-shadow: var(--box-shadow);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -122,7 +122,7 @@ a:hover {
 }
 
 .card:hover {
-  transform: translateY(-2px);
+  transform: translateY(-0.125rem);
   box-shadow: var(--box-shadow-hover);
 }
 
@@ -153,13 +153,13 @@ a:hover {
 .btn-primary:hover {
   background-color: var(--button-primary-hover) !important;
   border-color: var(--button-primary-hover) !important;
-  transform: translateY(-1px);
+  transform: translateY(-0.0625rem);
 }
 
 .btn-outline-primary {
   background-color: transparent !important;
   color: var(--primary-color) !important;
-  border: 1px solid var(--primary-color) !important;
+  border: 0.0625rem solid var(--primary-color) !important;
 }
 
 .btn-outline-primary:hover {
@@ -182,13 +182,13 @@ a:hover {
 .btn-outline-danger {
   background-color: transparent !important;
   color: var(--danger-color) !important;
-  border: 1px solid var(--danger-color) !important;
+  border: 0.0625rem solid var(--danger-color) !important;
 }
 
 .btn-outline-info {
   background-color: transparent !important;
   color: var(--info-color) !important;
-  border: 1px solid var(--info-color) !important;
+  border: 0.0625rem solid var(--info-color) !important;
 }
 
 .btn-outline-info:hover {
@@ -199,7 +199,7 @@ a:hover {
 /* Forms */
 .form-control {
   background-color: var(--input-bg) !important;
-  border: 1px solid var(--border-color) !important;
+  border: 0.0625rem solid var(--border-color) !important;
   color: var(--text-primary) !important;
   border-radius: 0.375rem;
   padding: 0.75rem;
@@ -228,31 +228,31 @@ a:hover {
 .alert-info {
   background-color: rgba(139, 233, 253, 0.1) !important;
   color: var(--info-color) !important;
-  border-left: 4px solid var(--info-color);
+  border-left: 0.25rem solid var(--info-color);
 }
 
 .alert-danger {
   background-color: rgba(255, 85, 85, 0.1) !important;
   color: var(--danger-color) !important;
-  border-left: 4px solid var(--danger-color);
+  border-left: 0.25rem solid var(--danger-color);
 }
 
 .alert-success {
   background-color: rgba(80, 250, 123, 0.1) !important;
   color: var(--success-color) !important;
-  border-left: 4px solid var(--success-color);
+  border-left: 0.25rem solid var(--success-color);
 }
 
 .alert-warning {
   background-color: rgba(241, 250, 140, 0.1) !important;
   color: var(--warning-color) !important;
-  border-left: 4px solid var(--warning-color);
+  border-left: 0.25rem solid var(--warning-color);
 }
 
 /* Navbar */
 .navbar {
   background-color: var(--navbar-bg) !important;
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 0.0625rem solid var(--border-color);
   padding: 1rem 0;
 }
 
@@ -321,46 +321,46 @@ a:hover {
 }
 
 /* Small devices (landscape phones, 576px and up) */
-@media (min-width: 576px) {
+@media (min-width: 36em) {
   .container {
-    max-width: 540px;
+    max-width: 33.75rem;
     margin-left: auto;
     margin-right: auto;
   }
 }
 
 /* Medium devices (tablets, 768px and up) */
-@media (min-width: 768px) {
+@media (min-width: 48em) {
   .container {
-    max-width: 720px;
+    max-width: 45rem;
   }
 }
 
 /* Large devices (desktops, 992px and up) */
-@media (min-width: 992px) {
+@media (min-width: 62em) {
   .container {
-    max-width: 960px;
+    max-width: 60rem;
   }
 }
 
 /* Extra large devices (large desktops, 1200px and up) */
-@media (min-width: 1200px) {
+@media (min-width: 75em) {
   .container {
-    max-width: 1140px;
+    max-width: 71.25rem;
   }
 }
 
 /* Extra extra large devices (larger desktops, 1400px and up) */
-@media (min-width: 1400px) {
+@media (min-width: 87.5em) {
   .container {
-    max-width: 1320px;
+    max-width: 82.5rem;
   }
 }
 
 /* Focus States for Accessibility */
 *:focus {
-  outline: 2px solid var(--primary-color);
-  outline-offset: 2px;
+  outline: 0.125rem solid var(--primary-color);
+  outline-offset: 0.125rem;
 }
 
 button:focus,
